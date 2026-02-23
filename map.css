@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #E1FAF9;
+    color: #592E83;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    background-color: #592E83;
+    color: #CAA8F5;
+}
+
+#map {
+    height: 80vh;
+    width: 90%;
+    margin: 20px auto;
+    border: 4px solid #9984D4;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Personnalisation popup */
+.leaflet-popup-content-wrapper {
+    background-color: #C3979F;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    border-radius: 8px;
+}
+
+.leaflet-popup-tip {
+    background-color: #C3979F;
+}
